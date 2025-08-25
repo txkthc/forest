@@ -1,0 +1,222 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+body, html {
+  height: 100%;
+  overflow: hidden;
+}
+
+.background {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: url("forestGIF.gif") no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+  animation: sway 5s infinite ease-in-out;
+  filter: brightness(0.6) contrast(1.2);
+}
+
+@keyframes sway {
+  0% { transform: scale(1.02) translateX(2px); }
+  50% { transform: scale(1.03) translateX(-2px); }
+  100% { transform: scale(1.02) translateX(2px); }
+}
+
+.todo-container {
+  color: #fff;
+  padding: 30px;
+  max-width: 600px;
+  margin: auto;
+  background-color: rgba(0, 0, 0, 0.6);
+  border: 2px solid #333;
+  border-radius: 10px;
+  margin-top: 10vh;
+  box-shadow: 0 0 20px #000;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #aaffaa;
+  text-shadow: 0 0 10px #0f0;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #fff;
+  position: relative;
+  padding-left: 10px;
+  cursor: pointer;
+  background-color: rgba(0,0,0,0.4);
+  border-radius: 5px;
+  padding: 8px 10px;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+li:hover {
+  background-color: rgba(0,255,0,0.2);
+}
+
+li::before {
+  content: "🪓";
+  margin-right: 10px;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  background: #111;
+  color: #0f0;
+  border: 1px solid #0f0;
+  outline: none;
+}
+
+button {
+  padding: 10px 20px;
+  background: #0f0;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #44ff44;
+}
+.top-bar {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 6px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: flex-end;
+  z-index: 100;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.wiki-button {
+  color: #aaffaa;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 6px 12px;
+  border: 2px solid #aaffaa;
+  border-radius: 8px;
+  background: rgba(0, 50, 0, 0.6);
+  box-shadow: 0 0 10px #0f0;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.wiki-button:hover {
+  background: #0f0;
+  color: #000;
+  box-shadow: 0 0 20px #0f0;
+}
+
+
+.todo-container {
+  margin-top: 60px; 
+}
+
+/* Perusasetukset */
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.wiki-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  color: #7fff7f;
+  text-shadow: 0 0 10px #0f0;
+}
+
+/* Materiaalikortti */
+.material-card {
+  display: flex;
+  background: rgba(20, 20, 20, 0.8);
+  border: 2px solid #228822;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  padding: 20px;
+  box-shadow: 0 0 15px #0a0;
+  transition: transform 0.3s ease;
+}
+
+.material-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px #2ecc71;
+}
+
+.material-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+  margin-right: 25px;
+  border: 2px solid #228822;
+  border-radius: 8px;
+  background-color: #121212;
+}
+
+.material-info h2 {
+  margin-top: 0;
+  color: #aaffaa;
+  text-shadow: 0 0 6px #0f0;
+}
+
+.material-info p {
+  font-size: 16px;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.material-info ul {
+  list-style-type: disc;
+  margin-left: 20px;
+  color: #99cc99;
+  font-weight: bold;
+}
+
+.material-info ul li {
+  margin-bottom: 4px;
+}
+
+.wiki-background {
+    background: url("WikiGIF.gif") no-repeat center center fixed;
+    background-size: cover;
+    background-color: #000; /* varaväri jos gif ei lataudu */
+}
